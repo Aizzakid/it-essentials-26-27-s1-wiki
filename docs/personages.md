@@ -17,3 +17,4 @@ Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verd
 | Professor X | Telepaat en leider van de X-Men die de scherf opspoort | Hoofdstuk 4 – Xavier's School|
 | Magneto | Meester van het magnetisme die de scherf voor zichzelf wil | Hoofdstuk 4 – Xavier's School|
 | Mystique | Gedaanteverwisselaar die zich voordoet als Falcon | Hoofdstuk 4 – Xavier's School|
+| Black Panther | Koning en beschermer van Wakanda | Hoofdstuk 5 – Wakanda|
