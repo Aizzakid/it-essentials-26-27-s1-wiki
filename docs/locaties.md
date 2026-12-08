@@ -7,3 +7,7 @@ Asgard ligt in een eigen rijk buiten de aarde en is het huis van de goden. Hier 
 ## New York
 
 New York ligt aan de oostkust van de Verenigde Staten. Spider-Man, Luke Cage, Falcon, Blade en Moon Knight komen hier samen nadat de scherf neerstort. De scherf verstoort de nacht en brengt vampieren op straat.
+
+## Kamar-Taj
+
+Kamar-Taj is een verborgen school voor magie in de bergen van Nepal. Doctor Strange leidt er zijn leerlingen. Hier ontdekken de helden dat de scherf de tijd kan openen.
