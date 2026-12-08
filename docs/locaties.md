@@ -1,17 +1,5 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+## Asgard
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
-
-## VUL AAN
-
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
-
-## VUL AAN
-
-VUL AAN
-
-## VUL AAN
-
-VUL AAN
+Asgard ligt in een eigen rijk buiten de aarde en is het huis van de goden. Hier begint de Regenboogbrug. Dat is de weg naar andere werelden. Thor en Loki komen hier vandaan en Storm en Hulk bezoeken de plek in het eerste stuk van het verhaal. Het is belangrijk voor het verhaal want hier steelt Loki de scherf van de Regenboogbrug.
