@@ -15,3 +15,7 @@ Kamar-Taj is een verborgen school voor magie in de bergen van Nepal. Doctor Stra
 ## Xavier's School
 
 Xavier's School ligt in de staat New York en is een school voor mutanten. Professor X en de X-Men wonen en trainen hier. Magneto en Mystique duiken hier onverwacht op.
+
+## Wakanda
+
+Wakanda is een verborgen en technologisch geavanceerd land in Afrika. Het land is rijk aan Vibranium. Hier valt Kang aan en wordt de scherf definitief opgesloten.
