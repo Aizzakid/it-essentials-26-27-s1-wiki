@@ -11,3 +11,7 @@ New York ligt aan de oostkust van de Verenigde Staten. Spider-Man, Luke Cage, Fa
 ## Kamar-Taj
 
 Kamar-Taj is een verborgen school voor magie in de bergen van Nepal. Doctor Strange leidt er zijn leerlingen. Hier ontdekken de helden dat de scherf de tijd kan openen.
+
+## Xavier's School
+
+Xavier's School ligt in de staat New York en is een school voor mutanten. Professor X en de X-Men wonen en trainen hier. Magneto en Mystique duiken hier onverwacht op.
