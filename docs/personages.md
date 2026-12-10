@@ -1,9 +1,5 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
-
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
 | Naam | Rol | Eerste verschijning | Status |
 |---|---|---|---|
 | Loki | God van list en bedrog die de scherf steelt | Hoofdstuk 1 – Asgard | Schurk |
