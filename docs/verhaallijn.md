@@ -1,1 +1,3 @@
 # Verhaallijn
+
+Het verhaal begint in Asgard, waar Loki een scherf van de Regenboogbrug steelt. Dat kristal kan poorten tussen werelden openen. Kang, een tijdreiziger, heeft Loki heimelijk aangezet tot deze diefstal omdat hij de scherf voor zijn eigen plannen nodig heeft. Loki gooit de scherf door een poort naar de aarde. Daar slaat de scherf in boven New York en brengt de nacht in de war. Vampieren komen op straat en de stad raakt in paniek.
